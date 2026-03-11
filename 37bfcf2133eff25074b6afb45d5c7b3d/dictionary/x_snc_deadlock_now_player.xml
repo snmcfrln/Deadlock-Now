@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Player" max_length="40" name="x_snc_deadlock_now_player" type="collection"/>
-    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Account Name" max_length="255" name="account_name" type="string"/>
-    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Badge Level" max_length="40" name="badge_level" type="integer"/>
-    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Possible Account IDs" max_length="1000" name="possible_account_ids" type="string"/>
-    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Rank" max_length="40" name="rank" type="integer"/>
-    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Ranked Rank" max_length="40" name="ranked_rank" type="integer"/>
-    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Ranked Subrank" max_length="40" name="ranked_subrank" type="integer"/>
-    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Top Hero IDs" max_length="1000" name="top_hero_ids" type="string"/>
+    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Account Name" max_length="255" name="x_snc_deadlock_now_player" element="account_name" type="string"/>
+    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Badge Level" max_length="40" name="x_snc_deadlock_now_player" element="badge_level" type="integer"/>
+    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Possible Account IDs" max_length="1000" name="x_snc_deadlock_now_player" element="possible_account_ids" type="string"/>
+    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Rank" max_length="40" name="x_snc_deadlock_now_player" element="rank" type="integer"/>
+    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Ranked Rank" max_length="40" name="x_snc_deadlock_now_player" element="ranked_rank" type="integer"/>
+    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Ranked Subrank" max_length="40" name="x_snc_deadlock_now_player" element="ranked_subrank" type="integer"/>
+    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Top Hero IDs" max_length="1000" name="x_snc_deadlock_now_player" element="top_hero_ids" type="string"/>
 </database>
