@@ -1,0 +1,3 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element db_object_id="03a55b2d33eff25074b6afb45d5c7b4c" label="Player" max_length="40" name="x_snc_deadlock_now_player" type="collection"/>
+</database>
